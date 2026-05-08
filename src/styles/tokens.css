@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --bg: 239 242 240;
+  --bg-elevated: 255 255 255;
+  --bg-muted: 232 237 233;
+  --border: 205 215 209;
+  --text: 4 63 62;
+  --text-muted: 83 104 100;
+  --primary: 188 233 74;
+  --primary-contrast: 4 63 62;
+  --success: 82 181 77;
+  --danger: 220 38 38;
+  --warning: 194 141 41;
+
+  /* Premium Tokens */
+  --accent: 188 233 74;
+  --accent-soft: 188 233 74 / 0.1;
+  --accent-glow: 188 233 74 / 0.4;
+  --glass-bg: 255 255 255 / 0.7;
+  --glass-border: 255 255 255 / 0.3;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: 11 21 20;
+  --bg-elevated: 16 30 28;
+  --bg-muted: 24 42 39;
+  --border: 49 72 68;
+  --text: 230 242 236;
+  --text-muted: 156 182 170;
+  --primary: 174 227 76;
+  --primary-contrast: 11 21 20;
+  --success: 112 214 118;
+  --danger: 248 113 113;
+  --warning: 240 198 97;
+
+  /* Premium Tokens */
+  --accent: 174 227 76;
+  --accent-soft: 174 227 76 / 0.1;
+  --accent-glow: 174 227 76 / 0.4;
+  --glass-bg: 16 30 28 / 0.7;
+  --glass-border: 49 72 68 / 0.3;
+}
+
